@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Para Mi Amor! ❤️</title>
+    <!-- Conecta el archivo de estilos CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Video de fondo -->
+    <!-- Asegúrate de que este archivo de video esté en la misma carpeta que este HTML -->
+    <video autoplay muted loop id="background-video">
+        <source src="Mi video de corazones.mp4" type="video/mp4">
+        Tu navegador no soporta el elemento de video.
+    </video>
+
+    <!-- Contenedor para las frases y fotos flotantes -->
+    <div id="floating-elements-container"></div>
+
+    <!-- Lienzo para el efecto de lluvia -->
+    <canvas id="rain-canvas"></canvas>
+    
+    <!-- Conecta el archivo de lógica JavaScript al final del cuerpo para asegurar que todo el HTML se cargue primero -->
+    <script src="script.js"></script>
+</body>
+</html>
